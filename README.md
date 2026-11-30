@@ -33,12 +33,7 @@ One file, cover included. Hosted as a release asset so browsers download it dire
 
 I spent over **$300 in OpenAI GPT-6.2 Sol API credits** putting this guide together. If it helped you revise, **even a ₹10 chai can make my day.**
 
-<details>
-<summary>View the API usage screenshot</summary>
-
 ![Model usage dashboard showing $361.51 total across the models displayed](assets/api-usage.png)
-
-</details>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/chai-still.png">
