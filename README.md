@@ -50,6 +50,26 @@ Each unit closes with its discussion forum questions.
 2. Read the bullets — each one is a self-contained examinable point.
 3. When a claim matters, follow the `[p. N]` citation into the source index on page 1 to find the original module and page.
 
+## Buy me a chai
+
+I spent over **$300 in OpenAI GPT-6.2 Sol API credits** putting this guide together. If it helped you revise, **even a ₹10 chai can make my day.**
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/chai-still.png">
+  <img src="assets/chai.gif" alt="Steaming chai in a clay kulhad, with cardamom and star anise" width="480">
+</picture>
+
+Scan the QR with your payment app to send a chai.
+
+<a href="assets/chai-payment-qr.jpg"><img src="assets/chai-payment-qr.jpg" alt="Slice payment QR code" width="272"></a>
+
+<details>
+<summary>View the API usage screenshot</summary>
+
+![Model usage dashboard showing $361.51 total across the models displayed](assets/api-usage.png)
+
+</details>
+
 ## Credits
 
 - **Course:** *Indian Knowledge System* (NTR26 ED144), NITTTR Bhopal, delivered on [SWAYAM](https://onlinecourses.swayam2.ac.in/e-learning/course/ntr26_ed144). Module authors and copyright in the underlying e-content belong to NITTTR and the respective authors.
