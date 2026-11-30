@@ -4,7 +4,7 @@ A consolidated, source-cited exam reference for the **Indian Knowledge System** 
 
 [![Course](https://img.shields.io/badge/SWAYAM-NTR26%20ED144-0b6e4f?style=flat-square)](https://onlinecourses.swayam2.ac.in/e-learning/course/ntr26_ed144)
 [![Pages](https://img.shields.io/badge/pages-374-1f6feb?style=flat-square)](#contents)
-[![Size](https://img.shields.io/badge/PDF-56.5%20MB-8957e5?style=flat-square)](#download)
+[![Size](https://img.shields.io/badge/PDF-59.7%20MB-8957e5?style=flat-square)](#download)
 
 **[Download the PDF](Indian-Knowledge-Systems-Facts-Only.pdf)** · **[Official course page](https://onlinecourses.swayam2.ac.in/e-learning/course/ntr26_ed144)**
 
@@ -25,9 +25,9 @@ The course e-content for *Indian Knowledge System* (NTR26 ED144) runs to hundred
 
 | File | Pages | Size |
 |---|---|---|
-| [Indian-Knowledge-Systems-Facts-Only.pdf](Indian-Knowledge-Systems-Facts-Only.pdf) | 375 (cover + 374) | 56.5 MB |
+| [Indian-Knowledge-Systems-Facts-Only.pdf](Indian-Knowledge-Systems-Facts-Only.pdf) | 375 (cover + 374) | 59.7 MB |
 
-One file, watermarked, cover included.
+One file, cover included.
 
 ## Contents
 
@@ -50,15 +50,9 @@ Each unit closes with its discussion forum questions.
 2. Read the bullets — each one is a self-contained examinable point.
 3. When a claim matters, follow the `[p. N]` citation into the source index on page 1 to find the original module and page.
 
-## Notes
-
-- **Watermark:** every page carries `Created by https://github.com/sahasr-aksha` in the bottom-right corner, flattened into the page image so it cannot be removed as a separate layer.
-- **Not text-searchable:** pages are high-resolution grayscale images (216 DPI) so the watermark cannot be lifted out. The original text-based build stays private.
-- **Compression:** 124 MB → 56.5 MB via 4-bit grayscale re-encoding at 144 DPI effective resolution, with no visible loss at normal zoom.
-
 ## Credits
 
 - **Course:** *Indian Knowledge System* (NTR26 ED144), NITTTR Bhopal, delivered on [SWAYAM](https://onlinecourses.swayam2.ac.in/e-learning/course/ntr26_ed144). Module authors and copyright in the underlying e-content belong to NITTTR and the respective authors.
-- **Compilation, cover, and watermark:** [sahasr-aksha](https://github.com/sahasr-aksha).
+- **Compilation and cover:** [sahasr-aksha](https://github.com/sahasr-aksha).
 
 Course content remains the property of its authors. This compilation is shared for personal study and revision; if you are the rights holder and want it taken down, open an issue.
